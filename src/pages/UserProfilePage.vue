@@ -345,7 +345,7 @@ const updateProfile = async () => {
       message: 'Profil güncellendi!',
       position: 'top'
     })
-  } catch (error) {
+  } catch {
     $q.notify({
       type: 'negative',
       message: 'Profil güncellenemedi',
@@ -373,7 +373,7 @@ const updatePassword = async () => {
       position: 'top'
     })
     closePasswordDialog()
-  } catch (error) {
+  } catch {
     $q.notify({
       type: 'negative',
       message: 'Şifre güncellenemedi',
@@ -415,7 +415,7 @@ const confirmDeleteAccount = async () => {
       message: 'Hesabınız silindi',
       position: 'top'
     })
-  } catch (error) {
+  } catch {
     $q.notify({
       type: 'negative',
       message: 'Hesap silinemedi',

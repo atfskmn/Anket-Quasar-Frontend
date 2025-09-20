@@ -155,7 +155,7 @@ export const useSurveyStore = defineStore('surveys', {
       this.error = null
 
       try {
-        const response = await surveyAPI.submitResponse(id, responseData)
+        await surveyAPI.submitResponse(id, responseData)
         return { success: true }
       } catch (error) {
         console.error('Submit response error:', error)

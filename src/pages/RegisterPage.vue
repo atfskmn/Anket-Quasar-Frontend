@@ -175,7 +175,7 @@ const register = async () => {
         position: 'top'
       })
     }
-  } catch (error) {
+  } catch {
     $q.notify({
       type: 'negative',
       message: 'Bir hata oluştu',

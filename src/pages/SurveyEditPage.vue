@@ -242,7 +242,7 @@
 </template>
 
 <script setup>
-import { ref, reactive, computed, onMounted } from 'vue'
+import { ref, reactive, onMounted } from 'vue'
 import { useRoute, useRouter } from 'vue-router'
 import { useQuasar } from 'quasar'
 import { useSurveyStore } from '../stores/surveys'
@@ -304,7 +304,7 @@ const fetchSurvey = async () => {
       })
       router.push('/user/surveys')
     }
-  } catch (error) {
+  } catch {
     $q.notify({
       type: 'negative',
       message: 'Bir hata oluştu',
@@ -335,7 +335,7 @@ const updateSurvey = async () => {
         position: 'top'
       })
     }
-  } catch (error) {
+  } catch {
     $q.notify({
       type: 'negative',
       message: 'Bir hata oluştu',
@@ -367,7 +367,7 @@ const saveQuestion = async () => {
         position: 'top'
       })
     }
-  } catch (error) {
+  } catch {
     $q.notify({
       type: 'negative',
       message: 'Bir hata oluştu',
@@ -385,7 +385,7 @@ const closeQuestionDialog = () => {
   questionForm.is_required = false
 }
 
-const editQuestion = (question) => {
+const editQuestion = () => {
   $q.notify({
     type: 'info',
     message: 'Soru düzenleme özelliği yakında eklenecek',
@@ -393,7 +393,7 @@ const editQuestion = (question) => {
   })
 }
 
-const deleteQuestion = (question) => {
+const deleteQuestion = () => {
   $q.notify({
     type: 'info',
     message: 'Soru silme özelliği yakında eklenecek',

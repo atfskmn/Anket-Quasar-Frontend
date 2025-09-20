@@ -13,9 +13,5 @@
 </template>
 
 <script setup>
-import { useAuthStore } from '../stores/auth'
-import { useSurveyStore } from '../stores/surveys'
-
-const authStore = useAuthStore()
-const surveyStore = useSurveyStore()
+// Bu sayfa sadece layout içeriği gösteriyor
 </script>
